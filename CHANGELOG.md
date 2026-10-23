@@ -2,6 +2,14 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions: [SemVer](https://semver.org/spec/v2.0.0.html).
 
+## [0.4.0] - 2026-10-23
+
+### Added
+- `docs/UPDATES.md`: read-only update checks for VS Code (`code --version` + the update server), extensions (`@updates`, `code --update-extensions`) and other programs (`winget upgrade`, every flag explained), what to update first, and a dated log. The first check found 2 extension updates (Claude Code, Ruff) and 28 winget upgrades. The program list itself is kept out of this public repo.
+
+### Changed
+- TOP_EXTENSIONS: installed versions refreshed for 13 extensions (e.g. YAML 1.25.0 → 2.0.0, Claude Code 2.1.296 → 2.1.308).
+
 ## [0.3.0] - 2026-10-11
 
 ### Added

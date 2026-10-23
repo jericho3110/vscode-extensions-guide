@@ -7,7 +7,7 @@ has its Marketplace page and its source code or docs, for further research.
 **How they were picked:** made by the language's own team or a well-known
 publisher, open source where possible, and doing something the editor can't
 do alone. Versions are the ones installed on this machine in October 2026
-(VS Code 1.141).
+(VS Code 1.141), refreshed October 23 (VS Code 1.143).
 
 ## Contents
 
@@ -77,15 +77,15 @@ they're used for; ★ marks the ones these projects use most.
 
 | Group | Extensions |
 | --- | --- |
-| Python ★ | `ms-python.python@2026.8.0`, `ms-python.vscode-pylance@2026.4.1`, `ms-python.debugpy@2026.6.0`, `ms-python.vscode-python-envs@1.38.0`, `charliermarsh.ruff@2026.86.0` |
-| Native ★ | `rust-lang.rust-analyzer@0.3.3073`, `llvm-vs-code-extensions.vscode-clangd@0.6.0`, `vadimcn.vscode-lldb@1.12.3` |
-| Other languages | `golang.go@0.56.1`, `redhat.java@1.56.0`, `ms-dotnettools.csharp@2.160.4` (+ `ms-dotnettools.vscode-dotnet-runtime@3.2.0`, pulled in by C#), `tauri-apps.tauri-vscode@0.2.9` |
-| Docs and config ★ | `davidanson.vscode-markdownlint@0.62.1`, `tamasfe.even-better-toml@0.21.2`, `redhat.vscode-yaml@1.25.0`, `mechatroner.rainbow-csv@3.24.1` |
-| Everywhere ★ | `usernamehw.errorlens@3.29.0`, `eamodio.gitlens@19.3.0`, `gruntfuggly.todo-tree@0.0.226`, `fill-labs.dependi@1.20.0`, `github.vscode-github-actions@0.32.3` |
+| Python ★ | `ms-python.python@2026.10.0`, `ms-python.vscode-pylance@2026.4.1`, `ms-python.debugpy@2026.6.0`, `ms-python.vscode-python-envs@1.40.0`, `charliermarsh.ruff@2026.88.0` |
+| Native ★ | `rust-lang.rust-analyzer@0.3.3089`, `llvm-vs-code-extensions.vscode-clangd@0.6.0`, `vadimcn.vscode-lldb@1.12.3` |
+| Other languages | `golang.go@0.58.0`, `redhat.java@1.58.0`, `ms-dotnettools.csharp@2.160.4` (+ `ms-dotnettools.vscode-dotnet-runtime@3.2.0`, pulled in by C#), `tauri-apps.tauri-vscode@0.2.9` |
+| Docs and config ★ | `davidanson.vscode-markdownlint@0.62.1`, `tamasfe.even-better-toml@0.21.2`, `redhat.vscode-yaml@2.0.0`, `mechatroner.rainbow-csv@3.24.1` |
+| Everywhere ★ | `usernamehw.errorlens@3.30.0`, `eamodio.gitlens@19.4.0`, `gruntfuggly.todo-tree@0.0.226`, `fill-labs.dependi@1.20.0`, `github.vscode-github-actions@0.32.3` |
 | Notebooks | `ms-toolsai.jupyter@2025.9.1` and its 4 helpers (keymap, renderers, cell tags, slideshow) |
 | Shell | `ms-vscode.powershell@2025.4.0` (October 11; for the `.ps1` scripts in Windows_Scripting_Guide and the Coding_Proj move) |
-| Containers | `ms-azuretools.vscode-containers@2.5.2`, `ms-vscode-remote.remote-containers@0.469.0`, `ms-kubernetes-tools.vscode-kubernetes-tools@1.4.1` |
-| AI ★ | `anthropic.claude-code@2.1.296`, `saoudrizwan.claude-dev@4.1.23` |
+| Containers | `ms-azuretools.vscode-containers@2.5.3`, `ms-vscode-remote.remote-containers@0.469.0`, `ms-kubernetes-tools.vscode-kubernetes-tools@1.4.1` |
+| AI ★ | `anthropic.claude-code@2.1.308`, `saoudrizwan.claude-dev@4.1.25` |
 
 The 9 added on October 10 for the multi-language projects (rust-analyzer,
 clangd, CodeLLDB, Go, Java, C#, Tauri, Ruff, GitHub Actions) and the 3 for
