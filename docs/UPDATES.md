@@ -110,6 +110,19 @@ machine runs, so only the counts are written down.
 - **winget:** 28 programs with upgrades. Most were patch or minor releases.
   Three were major: an automation tool (7.x → 8.x), a messaging app and a
   Windows game-input component.
+- **Applied:** both extensions (`code --install-extension <id> --force`) and
+  25 winget upgrades one id at a time (`--exact --silent
+  --accept-package-agreements --disable-interactivity`). What didn't go
+  through, and what each winget message means:
+
+  | Message | Cause | What to do |
+  | --- | --- | --- |
+  | "The installer will request to run as administrator ... You cancelled the installation." | needs a UAC prompt, and nobody was there to click Yes (3 packages) | run `winget upgrade --id <Id>` while at the PC |
+  | "the install technology is different from the current version installed" | installed as e.g. MSI, the new release is EXE/MSIX (2 packages) | uninstall, then `winget install`; a browser can just update itself from its About page |
+  | "No available upgrade found" on the retry | the first run had already finished it | nothing |
+
+  Skipped on purpose: the three major upgrades. A tool that scripts drive
+  should be upgraded while someone can re-test those scripts.
 
 ## 6. Exercises
 
