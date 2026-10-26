@@ -2,6 +2,11 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions: [SemVer](https://semver.org/spec/v2.0.0.html).
 
+## 2026-10-26
+
+### Added
+- INSTALLED_BY_CLAUDE §4: Serial Monitor (Microsoft) for the ESP32 project, why ESP-IDF waits, and that every extension was already current.
+
 ## [0.4.0] - 2026-10-23
 
 ### Added

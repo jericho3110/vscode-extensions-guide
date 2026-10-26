@@ -13,7 +13,8 @@ Undo any of them with `code --uninstall-extension <id>`.
 1. [October 10, 2026: language support for the side projects](#1-october-10-2026-language-support-for-the-side-projects)
 2. [October 10, 2026: looks and fun](#2-october-10-2026-looks-and-fun)
 3. [Turning the fun ones on](#3-turning-the-fun-ones-on)
-4. [References](#references)
+4. [October 26, 2026: microcontrollers (ESP32)](#4-october-26-2026-microcontrollers-esp32)
+5. [References](#references)
 
 ---
 
@@ -92,6 +93,16 @@ the editor, so run **Doki-Theme: Install Hatsune Miku's Sticker** yourself
 
 **Undo everything:** copy `settings.before-anime.json` back over
 `settings.json`, and run **Doki-Theme: Remove Sticker/Background**.
+
+## 4. October 26, 2026: microcontrollers (ESP32)
+
+All 37 installed extensions were already current (`code --update-extensions`: "No extension to update"). One added for the first ESP32 project:
+
+| Extension (id) | Version | Publisher | Why | Used by |
+| --- | --- | --- | --- | --- |
+| Serial Monitor `ms-vscode.vscode-serial-monitor` | 0.13.1 | Microsoft (verified publisher, about 2.15 million installs) | read and write a serial (COM) port inside VS Code: the board's prints and boot log | Verity plushie (ESP32 on COM3) |
+
+Considered and not installed yet: **ESP-IDF** (`espressif.esp-idf-extension`, Espressif), needed only when building C++ firmware (xiaozhi-esp32); it downloads a large toolchain on setup. MicroPython code needs no extension: type stubs (a pip package) teach Pylance its modules.
 
 ## References
 
