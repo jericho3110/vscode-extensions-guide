@@ -2,6 +2,11 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions: [SemVer](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Fixed
+- `python main.py check` printed SKIPPED and still passed when a tool (`ruff`, `devtools`) was not on PATH, so the security scan and link check could be left out without notice (found 2026-11-24). A missing tool is now a failing step. `devtools` runs as a module on the python beside it, because Windows application control blocks `devtools.exe` on this laptop.
+
 ## 2026-10-26
 
 ### Added

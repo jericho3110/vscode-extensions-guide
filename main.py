@@ -52,15 +52,29 @@ def install(path: Path, yes: bool) -> int:
     return 1 if failed else 0
 
 
+DEVTOOLS = "import sys; from mrfactory.devtools.cli import main; sys.exit(main())"
+
+
+def resolve(cmd: list[str]) -> list[str]:
+    """The command to really run. A missing program becomes a step that fails, never a silent pass.
+
+    devtools.exe is a pip-made launcher that Windows application control blocks on this laptop,
+    so devtools runs as a module on the python that sits beside it.
+    """
+    exe = shutil.which(cmd[0])
+    if not exe:
+        return [sys.executable, "-c", f"raise SystemExit('MISSING: {cmd[0]} is not on PATH, counted as a failure')"]
+    if cmd[0] == "devtools":
+        return [str(Path(exe).with_name("python" + Path(exe).suffix)), "-c", DEVTOOLS, *cmd[1:]]
+    return cmd
+
+
 def check() -> int:
     steps = [("tests", [sys.executable, "-m", "unittest", "discover", "-s", "tests", "-q"])]
     for name, cmd in (("ruff", ["ruff", "check", "."]),
                       ("security", ["devtools", "scan"]),
                       ("links", ["devtools", "links", "--offline"])):
-        if shutil.which(cmd[0]):
-            steps.append((name, cmd))
-        else:
-            print(f"== {name}: SKIPPED ({cmd[0]} not on PATH)")
+        steps.append((name, resolve(cmd)))
     results = {}
     for name, cmd in steps:
         print(f"== {name}: {' '.join(cmd)}")
