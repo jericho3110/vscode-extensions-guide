@@ -99,6 +99,7 @@ this in the gate.
 | 1 | `code` is a `.cmd` on Windows, so an id with `&` would run a command | strict id pattern before any call | `test_rejects_anything_cmd_exe_could_interpret` |
 | 2 | a bad list printed a Python traceback | catch `ValueError`/`OSError` in `main.py`, print one line | manual run (§3) |
 | 3 | a huge list file could use a lot of memory | 200 KB limit | `test_oversized_list_refused` |
+| 4 | the check gate printed SKIPPED and still passed when `ruff` or `devtools` was not on PATH, so the security scan could be left out without notice (found 2026-11-24) | a missing tool is now a failing step (`resolve` in `main.py`) | run `python main.py check` without the tools on PATH: it exits 1 |
 
 ## 7. Accepted risks
 
